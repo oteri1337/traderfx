@@ -159,7 +159,7 @@ The `pg` and `pg-hstore` drivers are installed, so `DB_DIALECT=postgres` should 
 
 ## Known limitations: read before handling real money
 
-This project dates from 2020 to 2022. The dependencies are up to date (see below), but some of the application's own design choices are not suitable for production funds as they stand:
+The dependencies are up to date (see below), but some of the application's own design choices are not suitable for production funds as they stand:
 
 - **Passwords** are hashed with unsalted MD5 (`AuthController.encryptPassword`). Move to bcrypt or argon2 before any real use.
 - **Wallet recovery phrases are stored in plaintext.** The app is custodial: each user's BIP-39 mnemonic is in `users.phrase` / `users.usdt_phrase`. Anyone with database access controls those funds.
