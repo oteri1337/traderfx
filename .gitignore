@@ -1,0 +1,28 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Old credential file (configuration now comes from .env)
+database.json
+
+# Database dumps can contain real user data and wallet phrases
+*.sql
+*.sql.gz
+
+# User uploads
+public_html/uploads/images/*
+!public_html/uploads/images/mwl.png
+!public_html/uploads/images/human.png
+
+# Build output (made by `npm run build`, which bakes in .env values)
+public_html/assets/javascript/reactapp*.js
+public_html/assets/css/reactapp*.css
+public_html/assets/javascript/*.LICENSE.txt
+
+# Old unused wallet code that contains a recovery phrase and a private key.
+# Kept on this machine only; never commit or publish it.
+src/middlewares/library/currencies/
+
+.DS_Store
+npm-debug.log*

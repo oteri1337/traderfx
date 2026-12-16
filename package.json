@@ -1,0 +1,80 @@
+{
+  "version": "0.0.1",
+  "name": "traderfxm",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "NODE_ENV=development node --watch src/index.js",
+    "build": "webpack",
+    "build:client": "webpack",
+    "start:client": "webpack --watch",
+    "db:create": "sequelize-cli db:create",
+    "migrate": "sequelize-cli db:migrate",
+    "seed": "sequelize-cli db:seed:all",
+    "rollback": "sequelize-cli db:migrate:undo",
+    "rollback:all": "sequelize-cli db:migrate:undo:all",
+    "setup": "npm run migrate && npm run seed && npm run build"
+  },
+  "dependencies": {
+    "@materializecss/materialize": "1.1.0",
+    "animate.css": "^3.7.2",
+    "bip39": "^3.1.0",
+    "bitcoin-address-validation": "^1.0.2",
+    "bitcore-lib": "^10.10.7",
+    "coinpayments": "^2.2.0",
+    "crypto-icons": "^1.0.62",
+    "dotenv": "^17.4.2",
+    "ejs": "^3.1.10",
+    "ethers": "^6.17.0",
+    "express": "^4.22.3",
+    "express-fileupload": "^1.6.0",
+    "express-session": "^1.19.0",
+    "materialize-stepper": "^3.1.0",
+    "moment": "^2.31.0",
+    "mysql2": "^3.27.0",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
+    "pg-hstore": "^2.3.4",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
+    "react-helmet": "^5.2.1",
+    "react-loading-skeleton": "^2.1.1",
+    "react-router-dom": "^5.3.4",
+    "react-transition-group": "^4.4.5",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^6.6.5",
+    "twilio": "^6.4.0",
+    "typeface-signika-negative": "^0.0.71",
+    "wowjs": "^1.1.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.20",
+    "@babel/preset-env": "^7.29.20",
+    "@babel/preset-react": "^7.29.17",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "mini-css-extract-plugin": "^2.10.2",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3"
+  },
+  "overrides": {
+    "bitcore-lib": {
+      "bn.js": "^4.12.5"
+    },
+    "ethers": {
+      "ws": "^8.23.2"
+    },
+    "sequelize": {
+      "uuid": "^11.1.1"
+    },
+    "js-beautify": {
+      ".": "^2.0.3",
+      "glob": "^15.0.5",
+      "minimatch": "^11.0.13"
+    }
+  }
+}

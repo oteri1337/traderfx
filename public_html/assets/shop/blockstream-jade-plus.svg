@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4f7"/><stop offset="1" stop-color="#d2e3ea"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".28"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g filter="url(#shadow)"><rect x="275" y="135" width="250" height="230" rx="30" fill="#1e2a30"/><rect x="275" y="135" width="250" height="230" rx="30" fill="url(#sheen)"/></g><rect x="297" y="157" width="206" height="118" rx="18" fill="#05090b"/><text x="400" y="207" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e9f6fb" text-anchor="middle">Jade Plus</text><text x="400" y="241" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#9cc7d6" text-anchor="middle">Scan QR to sign</text><circle cx="489" cy="327" r="14" fill="#0c1215" stroke="#3a4b53" stroke-width="3"/><circle cx="489" cy="327" r="5" fill="#2b4f63"/><rect x="305" y="313" width="44" height="26" rx="10" fill="#2d3d45"/><rect x="359" y="313" width="44" height="26" rx="10" fill="#2d3d45"/>
+</svg>

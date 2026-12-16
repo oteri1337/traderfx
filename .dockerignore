@@ -1,0 +1,27 @@
+node_modules
+npm-debug.log*
+.git
+.DS_Store
+**/.DS_Store
+
+# Secrets and data never go into the image; pass them at runtime with --env-file
+.env
+.env.*
+!.env.example
+*.sql
+*.sql.gz
+database.json
+
+# User uploads (the two default images are kept)
+public_html/uploads/images/*
+!public_html/uploads/images/mwl.png
+!public_html/uploads/images/human.png
+
+# Rebuilt inside the image
+public_html/assets/javascript/*.LICENSE.txt
+
+Dockerfile
+.dockerignore
+
+# Old unused wallet code with a recovery phrase and a private key
+src/middlewares/library/currencies/
